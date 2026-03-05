@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/darkus/Desktop/code/simulations/ballPhysx/build",
+  "command": "/usr/bin/gcc -I/home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glfw-3.4/include -I/home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glad/include -g -g -Wall -Wextra -o CMakeFiles/nBody.dir/dependencies/glad/src/glad.c.o -c /home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glad/src/glad.c",
+  "file": "/home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glad/src/glad.c",
+  "output": "/home/darkus/Desktop/code/simulations/ballPhysx/build/CMakeFiles/nBody.dir/dependencies/glad/src/glad.c.o"
+},
+{
+  "directory": "/home/darkus/Desktop/code/simulations/ballPhysx/build",
+  "command": "/usr/bin/g++ -I/home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glfw-3.4/include -I/home/darkus/Desktop/code/simulations/ballPhysx/dependencies/glad/include -g -g -Wall -Wextra -o CMakeFiles/nBody.dir/src/main.cpp.o -c /home/darkus/Desktop/code/simulations/ballPhysx/src/main.cpp",
+  "file": "/home/darkus/Desktop/code/simulations/ballPhysx/src/main.cpp",
+  "output": "/home/darkus/Desktop/code/simulations/ballPhysx/build/CMakeFiles/nBody.dir/src/main.cpp.o"
+}
+]

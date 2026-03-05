@@ -1,0 +1,3 @@
+/home/darkus/Desktop/code/simulations/ballPhysx/build/CMakeFiles/nBody.dir
+/home/darkus/Desktop/code/simulations/ballPhysx/build/CMakeFiles/edit_cache.dir
+/home/darkus/Desktop/code/simulations/ballPhysx/build/CMakeFiles/rebuild_cache.dir

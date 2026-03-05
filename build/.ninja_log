@@ -1,0 +1,4 @@
+# ninja log v7
+2	399	1771748110711921783	CMakeFiles/ballPhysx.dir/dependencies/glad/src/glad.c.o	62b1678a1edf6b38
+1	1252	1772637706448491884	CMakeFiles/ballPhysx.dir/src/main.cpp.o	575d88f268442c8e
+1252	1348	1772637707699504078	ballPhysx	d0a99cdd7a11cedf
